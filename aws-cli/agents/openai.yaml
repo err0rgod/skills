@@ -1,0 +1,4 @@
+interface:
+  display_name: "AWS CLI Setup"
+  short_description: "Set up AWS CLI and Agent Toolkit safely"
+  default_prompt: "Use $aws-cli to install and authenticate AWS CLI, configure a Region, and verify Agent Toolkit setup."

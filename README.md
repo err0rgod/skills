@@ -7,15 +7,16 @@ This repository contains portable Agent Skills that teach AI coding agents how t
 | Skill | Purpose |
 | --- | --- |
 | [`aws-cli`](aws-cli/) | Install and authenticate AWS CLI v2, verify identity, configure AWS Agent Toolkit, and install AWS experience rules. |
+| [`kimi-webbridge`](kimi-webbridge/) | Control the user's real browser through the local Kimi WebBridge daemon for browsing, search, screenshots, and webpage interaction. |
 
 The AWS workflow is adapted from the official [AWS Agent Toolkit setup instructions](https://github.com/aws/agent-toolkit-for-aws/blob/main/setup-instructions/setup.md).
 
 ## Before installing
 
 - Review `SKILL.md` and every bundled reference before giving an agent permission to execute commands.
-- Install the whole `aws-cli` directory, not only `SKILL.md`; the workflow depends on its `references/` files.
+- Install the whole skill directory, not only `SKILL.md`; some workflows depend on bundled `references/` files.
 - Never place AWS access keys, secret keys, session tokens, passwords, or browser codes in this repository or an agent prompt.
-- The skill uses browser-based `aws login` and requires shell access, internet access to official AWS endpoints, and permission to execute the AWS installer.
+- The AWS skill uses browser-based `aws login` and requires shell access, internet access to official AWS endpoints, and permission to execute the AWS installer.
 
 Run the examples below from this repository's root directory.
 
@@ -128,6 +129,18 @@ Diagnose why aws agent-toolkit list-available-skills is failing.
 
 The skill covers AWS CLI and Agent Toolkit setup only. It does not authorize an agent to create, modify, or delete AWS resources.
 
+## Kimi WebBridge examples
+
+Example requests:
+
+```text
+Use the kimi-webbridge skill to search the web in my browser and summarize the top results.
+Use Kimi WebBridge to open this dashboard, take a screenshot, and tell me what is visible.
+Use $kimi-webbridge to interact with the webpage I already have open.
+```
+
+The skill controls a local browser through Kimi WebBridge. It does not bypass captchas, trusted-click checks, or user approval for sensitive account actions.
+
 ## Add another CLI skill
 
-Keep each tool in a separate, self-contained directory named `<tool>-cli`. Include a concise `SKILL.md`, add `references/` only for details loaded on demand, and add scripts only when deterministic automation is necessary. Do not make one skill depend on files inside another skill.
+Keep each tool in a separate, self-contained directory named after the skill. Include a concise `SKILL.md`, add `references/` only for details loaded on demand, and add scripts only when deterministic automation is necessary. Do not make one skill depend on files inside another skill.

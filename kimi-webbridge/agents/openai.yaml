@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kimi WebBridge"
+  short_description: "Control a real browser with WebBridge"
+  default_prompt: "Use $kimi-webbridge to open a browser tab, interact with a webpage, and summarize what you find."

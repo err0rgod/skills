@@ -1,0 +1,4 @@
+interface:
+  display_name: "Render CLI"
+  short_description: "Manage Render services from the terminal"
+  default_prompt: "Use $render-cli to inspect a Render service, validate render.yaml, or trigger a deploy safely."

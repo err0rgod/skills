@@ -7,7 +7,9 @@ This repository contains portable Agent Skills that teach AI coding agents how t
 | Skill | Purpose |
 | --- | --- |
 | [`aws-cli`](aws-cli/) | Install and authenticate AWS CLI v2, verify identity, configure AWS Agent Toolkit, and install AWS experience rules. |
+| [`gh-cli`](gh-cli/) | Use GitHub CLI for repositories, issues, pull requests, Actions, releases, API calls, and GitHub agent skills. |
 | [`kimi-webbridge`](kimi-webbridge/) | Control the user's real browser through the local Kimi WebBridge daemon for browsing, search, screenshots, and webpage interaction. |
+| [`render-cli`](render-cli/) | Manage Render services, deploys, logs, Blueprints, workspaces, datastores, and Render agent skills. |
 
 The AWS workflow is adapted from the official [AWS Agent Toolkit setup instructions](https://github.com/aws/agent-toolkit-for-aws/blob/main/setup-instructions/setup.md).
 
@@ -140,6 +142,30 @@ Use $kimi-webbridge to interact with the webpage I already have open.
 ```
 
 The skill controls a local browser through Kimi WebBridge. It does not bypass captchas, trusted-click checks, or user approval for sensitive account actions.
+
+## GitHub CLI examples
+
+Example requests:
+
+```text
+Use the gh-cli skill to inspect open pull requests and failing checks in this repository.
+Use $gh-cli to create an issue for this bug with labels and a concise body.
+Use the GitHub CLI skill to call the GitHub API and summarize workflow failures.
+```
+
+The skill uses GitHub CLI safely from local or CI contexts. It does not authorize merging, deleting, publishing, or permission changes without explicit user intent.
+
+## Render CLI examples
+
+Example requests:
+
+```text
+Use the render-cli skill to validate render.yaml and list Render services in the active workspace.
+Use $render-cli to inspect the latest deploy and tail logs for this service.
+Use the Render CLI skill to trigger a deploy after checking the target service ID.
+```
+
+The skill manages Render through the official CLI. It treats deploys, restarts, database access, SSH, service updates, and deletes as important actions requiring explicit approval.
 
 ## Add another CLI skill
 

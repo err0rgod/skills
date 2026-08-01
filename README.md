@@ -1,5 +1,7 @@
 # CLI Skills for AI Agents
 
+[![Views](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ferr0rgod%2Fskills&count_bg=%2379C83D&title_bg=%23555555&title=views&edge_flat=true)](https://hits.seeyoufarm.com)
+
 This repository contains portable Agent Skills that teach AI coding agents how to work with command-line tools through repeatable, safety-conscious workflows.
 
 ## Available skills

@@ -21,7 +21,7 @@ This script will seamlessly clone the repo, install Node 22+ if needed, build it
 
 - Use `browser_snapshot` first to read pages and locate interactive elements. It returns a structured accessibility tree and assigns temporary element IDs (like `e1`, `e2`).
 - Do not guess CSS selectors. Use the element IDs returned by `browser_snapshot` for interactions (`browser_click`, `browser_type`, `browser_clear`).
-- You can navigate the user's browser using `browser_navigate`. If it's a new task, you should open a new tab grouped logically.
+- **CRITICAL:** You must ALWAYS perform your work inside a tab group. When opening a new task, use `browser_open_tab` or `browser_navigate` and group the tabs logically so the user's browser stays organized.
 - Conduit has strict **permissions** and **domain policies**. If an action fails with `PERMISSION_DENIED` or `DOMAIN_NOT_ALLOWED`, inform the user that they must authorize the domain or action using the CLI (e.g., `conduit allow-domain example.com` or `conduit config set security.permissions '["browser.read","browser.navigate"]'`).
 - Wait for pages to load. Use `browser_wait_for` if you are expecting dynamic elements to render.
 - Keep the workspace clean. Close temporary tabs using `browser_close_tab`.

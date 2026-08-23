@@ -16,7 +16,7 @@ Conduit requires Node.js 22 or newer. If the user asks to install it, run the re
 - Windows PowerShell: `irm https://raw.githubusercontent.com/err0rgod/conduit/main/scripts/install.ps1 | iex`
 - macOS/Linux Bash: `curl -fsSL https://raw.githubusercontent.com/err0rgod/conduit/main/scripts/install.sh | bash`
 
-The installer downloads checksummed backend and extension release artifacts, installs them in user-owned directories, configures the current-user Native Messaging host, and prints the exact versioned extension directory. It does not install Node.js or clone and build the repositories. Ask the user to load the printed directory through `chrome://extensions` or `edge://extensions` with Developer mode and Load unpacked.
+The installer resolves the newest backend and standalone extension releases independently, verifies each release's checksum, installs them in user-owned directories, configures the current-user Native Messaging host, and prints the exact versioned extension directory. It also prints this skill's portable directory and raw `SKILL.md` URLs for Agent Skills-compatible harnesses. It does not install Node.js or clone and build the repositories. Ask the user to load the printed extension directory through `chrome://extensions` or `edge://extensions` with Developer mode and Load unpacked.
 
 ## Operating Rules
 

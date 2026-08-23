@@ -9,6 +9,7 @@ This repository contains portable Agent Skills that teach AI coding agents how t
 | Skill | Purpose |
 | --- | --- |
 | [`aws-cli`](aws-cli/) | Install and authenticate AWS CLI v2, verify identity, configure AWS Agent Toolkit, and install AWS experience rules. |
+| [`conduit`](conduit/) | Install and operate the local-first Conduit browser-control bridge with explicit browser and daemon authorization. |
 | [`gh-cli`](gh-cli/) | Use GitHub CLI for repositories, issues, pull requests, Actions, releases, API calls, and GitHub agent skills. |
 | [`kimi-webbridge`](kimi-webbridge/) | Control the user's real browser through the local Kimi WebBridge daemon for browsing, search, screenshots, and webpage interaction. |
 | [`render-cli`](render-cli/) | Manage Render services, deploys, logs, Blueprints, workspaces, datastores, and Render agent skills. |
@@ -121,6 +122,13 @@ Copy the complete `aws-cli` directory into the harness's documented personal or 
 
 This package follows the portable [Agent Skills format](https://agentskills.io).
 
+The Conduit installer prints both portable skill locations after installation:
+
+- Directory: `https://github.com/err0rgod/skills/tree/main/conduit`
+- Raw entry: `https://raw.githubusercontent.com/err0rgod/skills/main/conduit/SKILL.md`
+
+The current Conduit skill is self-contained, but installing its directory is preferred so future sibling references are preserved.
+
 ## Use the skill
 
 Example requests:
@@ -144,6 +152,18 @@ Use $kimi-webbridge to interact with the webpage I already have open.
 ```
 
 The skill controls a local browser through Kimi WebBridge. It does not bypass captchas, trusted-click checks, or user approval for sensitive account actions.
+
+## Conduit examples
+
+Example requests:
+
+```text
+Use the conduit skill to install Conduit and show me the extension directory to load.
+Use $conduit to inspect the current browser tab after I grant that site.
+Diagnose a Conduit permission or domain-policy denial without broadening access automatically.
+```
+
+The Conduit skill preserves separate Chromium host-access, daemon capability, and domain-policy checks. It does not authorize broad access on the user's behalf.
 
 ## GitHub CLI examples
 

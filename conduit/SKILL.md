@@ -24,7 +24,7 @@ The installer downloads and verifies only the backend, installs it in user-owned
 
 - Chrome/Brave store listing: `https://chromewebstore.google.com/detail/conduit-extension/gjhipjgiapijcdnflldnoenafeegmfpc`
 - Microsoft Edge: `https://microsoftedge.microsoft.com/addons/search/conduit`
-- Firefox: `https://addons.mozilla.org/firefox/search/?q=Conduit`
+- Firefox (approved): `https://addons.mozilla.org/en-US/firefox/addon/conduit/`
 
 Fallback for Chrome/Brave while the store listing is unavailable:
 

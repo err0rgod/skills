@@ -20,13 +20,13 @@ Conduit requires Node.js 22 or newer. Installation has three separate steps and 
 
 The installer downloads and verifies only the backend, installs it in user-owned directories, and configures current-user Native Messaging. It does not install Node.js, a browser extension, or system packages.
 
-2. Have the user install Conduit Extension from the browser store when available. The Chrome Web Store listing may be temporarily unavailable; in that case use the verified unpacked GitHub release and Chrome Developer mode:
+2. Have the user install Conduit Extension from the browser store. Chrome and Brave use the live Chrome Web Store listing; Firefox uses the approved Mozilla listing. Keep the verified unpacked GitHub release as a development or recovery fallback:
 
 - Chrome/Brave store listing: `https://chromewebstore.google.com/detail/conduit-extension/gjhipjgiapijcdnflldnoenafeegmfpc`
 - Microsoft Edge: `https://microsoftedge.microsoft.com/addons/search/conduit`
 - Firefox (approved): `https://addons.mozilla.org/en-US/firefox/addon/conduit/`
 
-Fallback for Chrome/Brave while the store listing is unavailable:
+Development or recovery fallback for Chrome/Brave:
 
 - Download `https://github.com/err0rgod/conduit-extension/releases/download/v0.1.3/conduit-extension-unpacked-v0.1.3.zip`.
 - Extract it, open `chrome://extensions`, enable Developer mode, choose **Load unpacked**, and select the extracted folder containing `manifest.json`.

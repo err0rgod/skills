@@ -28,7 +28,7 @@ The installer downloads and verifies only the backend, installs it in user-owned
 
 Development or recovery fallback for Chrome/Brave:
 
-- Download `https://github.com/err0rgod/conduit-extension/releases/download/v0.1.3/conduit-extension-unpacked-v0.1.3.zip`.
+- Download `https://github.com/err0rgod/conduit-extension/releases/download/v1.1.4/conduit-extension-unpacked-v1.1.4.zip`.
 - Extract it, open `chrome://extensions`, enable Developer mode, choose **Load unpacked**, and select the extracted folder containing `manifest.json`.
 - Keep the extracted folder in place. This archive preserves the deterministic development ID already trusted by the backend.
 
